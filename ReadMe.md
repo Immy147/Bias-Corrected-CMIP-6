@@ -1112,6 +1112,6 @@ Climate & Hydrological Risk Research
 
 **Author:** Imran Ul Haq
 
-**Position:** Climate Analyst, Weather and Climate Services, Islamabad
+**Research associate:** Climate Analyst, Weather and Climate Services, Islamabad
 
 **Repository:** CMIP6 Bias Correction and Climate Impact Analysis
