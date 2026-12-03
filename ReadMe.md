@@ -1,8 +1,5 @@
 # Bias-Corrected CMIP6 Climate Data Processing for SWAT+ Modeling
 
-**Author:** Imran Ul Haq
-**Climate Analyst — Weather and Climate Services, Islamabad, Pakistan**
-
 ---
 
 ## 🌍 Overview
